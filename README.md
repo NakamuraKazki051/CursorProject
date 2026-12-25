@@ -10,7 +10,7 @@ Cursor（と Claude Code）で作った3つの Web アプリをまとめたフ�
 |---|---|---|---|
 | どんなアプリ | やることをカンバンで管理 | お金の出入りをカンバンで記録（袋分け家計簿） | 旧Twitter風の SNS |
 | フォルダ | `TaskManagement/` | `IncomeandExpenceManagement/` | `RaiseLine/` |
-| リポジトリ | [task-manager-app](https://github.com/NakamuraKazki051/task-manager-app) | [finance-manager-app](https://github.com/NakamuraKazki051/finance-manager-app) | [sns-app](https://github.com/NakamuraKazki051/sns-app) |
+| リポジトリ | [task-manager-app](https://github.com/NakamuraKazki051/task-manager-app) | [finance-manager-app](https://github.com/NakamuraKazki051/finance-manager-app) | [RaiseLine](https://github.com/NakamuraKazki051/RaiseLine) |
 | 画面 | HTML / CSS / JavaScript（フレームワークなし） | Next.js 16 + React 19 + TypeScript | React 19 + TypeScript + Vite |
 | API | Java 25 + Spring Boot 4.1 | Ruby 4.0 + Rails 8.1 | Java 25 + Spring Boot 4.1 |
 | データベース | PostgreSQL 16 | MySQL 8.4 | MySQL 8.4 |
